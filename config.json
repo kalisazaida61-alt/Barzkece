@@ -1,4 +1,4 @@
 {
     "baseUrl": "http://serverpanelprivate.tokopanel.store:2116",
-    "wsUrl": "ws://serverpanelprivate.tokopanel.store:2116",
+    "wsUrl": "serverpanelprivate.tokopanel.store:2116"
 }
