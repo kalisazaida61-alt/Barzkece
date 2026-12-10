@@ -1,4 +1,4 @@
 {
-  "baseUrl": "http://DOMAIN:4015",
-  "wsUrl": "ws://domain:4015"
+    "baseUrl": "http://serverpanelprivate.tokopanel.store:2116",
+    "wsUrl": "ws://serverpanelprivate.tokopanel.store:2116",
 }
