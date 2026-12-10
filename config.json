@@ -1,1 +1,4 @@
-
+{
+  "baseUrl": "http://DOMAIN:4015",
+  "wsUrl": "ws://domain:4015"
+}
